@@ -1,0 +1,50 @@
+{
+  "slug": "logo-cloud-grid",
+  "name": "logo-cloud-grid",
+  "title": "Logo Cloud Grid",
+  "version": "1.0.0",
+  "minBoodooVersion": "1.0.0",
+  "maxBoodooVersion": "1.4.7",
+  "description": "Clean responsive 6-column logo cloud grid showcasing trusted companies and startups built with Boodoo components and haticons.",
+  "layer": "organism",
+  "platforms": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "stacks": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "dependencies": {},
+  "preview": "preview/index.html",
+  "repoUrl": "https://github.com/prashmaybe/logo-cloud-grid",
+  "repository": "https://github.com/prashmaybe/logo-cloud-grid",
+  "files": [
+    "html/logo-cloud-grid.css",
+    "html/logo-cloud-grid.html",
+    "js/logo-cloud-grid.js",
+    "react/LogoCloudGrid.tsx",
+    "vue/LogoCloudGrid.vue",
+    "react-native/LogoCloudGrid.tsx",
+    "preview/index.html"
+  ],
+  "variants": {
+    "default": {
+      "description": "Centered heading and 6x2 responsive company logo grid",
+      "files": [
+        "html/logo-cloud-grid.css",
+        "html/logo-cloud-grid.html",
+        "js/logo-cloud-grid.js",
+        "react/LogoCloudGrid.tsx",
+        "vue/LogoCloudGrid.vue",
+        "react-native/LogoCloudGrid.tsx"
+      ]
+    }
+  }
+}
